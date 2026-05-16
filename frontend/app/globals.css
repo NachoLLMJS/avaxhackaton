@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --lavender:    #b8a5e8;
+  --lavender-dk: #9580c7;
+  --mint:        #86d9c4;
+  --mint-dk:     #5fb8a0;
+  --pink:        #ec9bc4;
+  --pink-dk:     #d77aa8;
+  --cream:       #fff7ec;
+  --paper:       #faf3ff;
+  --grid:        #d8c8ee;
+  --ink:         #3a2657;
+  --ink-soft:    #6a4d8f;
+  --avax-red:    #e84142;
+}
+
+html, body {
+  min-height: 100%;
+  color: var(--ink);
+  font-family: 'Patrick Hand', cursive;
+  background: linear-gradient(160deg, #c9b6f0 0%, #b8d9f0 50%, #b8e8d0 100%) fixed;
+}
+
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.35;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Sparkle stars */
+body::after {
+  content: '';
+  position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background-image:
+    radial-gradient(circle at 8% 18%, #fff 1px, transparent 2px),
+    radial-gradient(circle at 22% 72%, #fff 1px, transparent 2px),
+    radial-gradient(circle at 88% 30%, #fff 1px, transparent 2px),
+    radial-gradient(circle at 70% 85%, #fff 1px, transparent 2px),
+    radial-gradient(circle at 45% 12%, #fff 1.5px, transparent 2.5px),
+    radial-gradient(circle at 95% 65%, #fff 1px, transparent 2px),
+    radial-gradient(circle at 5% 50%, #fff 1px, transparent 2px);
+  background-size: 100% 100%;
+  opacity: 0.6;
+}
+
+/* Font utilities */
+.font-caveat  { font-family: 'Caveat', cursive; }
+.font-hand    { font-family: 'Patrick Hand', cursive; }
+.font-pixel   { font-family: 'VT323', monospace; }
+.font-mono-bc { font-family: 'Space Mono', monospace; }
+
+/* Candy button */
+.btn-candy {
+  font-family: 'Caveat', cursive;
+  font-weight: 700;
+  border: 2.5px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  border-radius: 99px;
+  cursor: pointer;
+  transition: all 0.15s;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn-candy:hover  { transform: translate(-1px, -1px) rotate(-1deg); box-shadow: 4px 4px 0 var(--ink); }
+.btn-candy:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+
+/* Scrapbook card */
+.card-scrap {
+  background: var(--paper);
+  border: 2.5px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 4px 4px 0 var(--ink);
+  position: relative;
+}
+
+/* Pulse dot */
+@keyframes bc-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+.pulse-dot { animation: bc-pulse 2s ease-in-out infinite; }
