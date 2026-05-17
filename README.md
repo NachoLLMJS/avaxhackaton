@@ -1,6 +1,6 @@
 # Brick Protocol
 
-![Brick Protocol logo](assets/brand/brick-protocol-logo-house-vault.png)
+![Brick Protocol logo](frontend/public/brand/brick-protocol-logo-house-vault.png)
 
 Brick Protocol is a hackathon dApp built on Avalanche Fuji Testnet for fractional real-estate investing. It lets users connect a wallet, request mock USDT, buy fractions of tokenized properties, track ownership on-chain, and claim rewards once a property is fully funded.
 
@@ -186,18 +186,18 @@ Testnet token used for the hackathon demo.
 
 ## Brand assets
 
-The repository includes the generated visual assets in `assets/brand/`.
+The repository includes the generated visual assets in `frontend/public/brand/` so GitHub can preview them and the Next.js app can serve them from `/brand/...`. The original copies also remain in `assets/brand/`.
 
 | Asset | Preview |
 | --- | --- |
-| House vault logo | ![House vault logo](assets/brand/brick-protocol-logo-house-vault.png) |
-| Pastel house logo | ![Pastel house logo](assets/brand/brick-protocol-logo-pastel-house.png) |
-| Property token seal | ![Property token seal](assets/brand/brick-protocol-logo-property-token-seal.png) |
-| Token building | ![Token building logo](assets/brand/brick-protocol-logo-token-building.png) |
-| Brick mascot | ![Brick mascot](assets/brand/brick-protocol-logo-brick-mascot.png) |
-| Bricks progress | ![Bricks progress](assets/brand/brick-protocol-logo-bricks-progress.png) |
-| Key deed | ![Key deed](assets/brand/brick-protocol-logo-key-deed.png) |
-| AI generated option | ![AI logo](assets/brand/brick-protocol-logo-ai.png) |
+| House vault logo | ![House vault logo](frontend/public/brand/brick-protocol-logo-house-vault.png) |
+| Pastel house logo | ![Pastel house logo](frontend/public/brand/brick-protocol-logo-pastel-house.png) |
+| Property token seal | ![Property token seal](frontend/public/brand/brick-protocol-logo-property-token-seal.png) |
+| Token building | ![Token building logo](frontend/public/brand/brick-protocol-logo-token-building.png) |
+| Brick mascot | ![Brick mascot](frontend/public/brand/brick-protocol-logo-brick-mascot.png) |
+| Bricks progress | ![Bricks progress](frontend/public/brand/brick-protocol-logo-bricks-progress.png) |
+| Key deed | ![Key deed](frontend/public/brand/brick-protocol-logo-key-deed.png) |
+| AI generated option | ![AI logo](frontend/public/brand/brick-protocol-logo-ai.png) |
 
 ## Run locally
 

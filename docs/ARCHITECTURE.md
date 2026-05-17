@@ -265,3 +265,11 @@ A production-ready version should add:
 - Event indexing with The Graph or a custom indexer.
 - Better handling of overfunding and refunds.
 - Multi-sig treasury and access control.
+
+
+## Static assets
+
+Generated brand images are stored in two places:
+
+- `frontend/public/brand/` for the Next.js app and GitHub README previews. In the app, these can be referenced as `/brand/<filename>.png`.
+- `assets/brand/` as a root-level archive of the generated visual assets.
