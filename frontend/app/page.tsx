@@ -4,6 +4,7 @@ import { useReadContract } from "wagmi";
 import { Header } from "@/components/Header";
 import { PropertyCard } from "@/components/PropertyCard";
 import { BRICKCHAIN_ADDRESS, BRICKCHAIN_ABI, MOCK_PROPERTIES } from "@/lib/contracts";
+import { assetPath } from "@/lib/assets";
 
 export default function Home() {
   const { data: properties, isLoading } = useReadContract({
@@ -37,7 +38,7 @@ export default function Home() {
           transform: "rotate(-1deg)",
         }}>
           <span className="w-2 h-2 rounded-full pulse-dot" style={{ background: "var(--avax-red)" }} />
-          <img src="/avalanche-avax-logo.png" alt="AVAX" className="w-4 h-4 object-contain" />
+          <img src={assetPath("/avalanche-avax-logo.png")} alt="AVAX" className="w-4 h-4 object-contain" />
           <span className="text-sm">Avalanche Fuji Testnet</span>
         </div>
 

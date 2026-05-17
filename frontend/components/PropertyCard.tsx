@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { assetPath } from "@/lib/assets";
 
 interface Property {
   id: bigint;
@@ -82,7 +83,7 @@ export function PropertyCard({ property, index = 0 }: { property: Property; inde
             border: "1.5px solid var(--ink)",
             boxShadow: "1px 1px 0 var(--ink)",
           }}>
-            <img src="/avalanche-avax-logo.png" alt="AVAX" className="w-3.5 h-3.5 object-contain" />
+            <img src={assetPath("/avalanche-avax-logo.png")} alt="AVAX" className="w-3.5 h-3.5 object-contain" />
             <span className="text-xs" style={{ fontFamily: "'Patrick Hand', cursive", color: "var(--ink)" }}>Fuji</span>
           </div>
         </div>

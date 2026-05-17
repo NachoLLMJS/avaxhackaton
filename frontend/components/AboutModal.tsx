@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { assetPath } from "@/lib/assets";
 
 interface Props {
   onClose: () => void;
@@ -318,7 +319,7 @@ export function AboutModal({ onClose }: Props) {
 
         {/* Footer */}
         <div style={{ background: "var(--lavender)", borderTop: "2px solid var(--ink)", padding: "10px 22px", display: "flex", alignItems: "center", gap: 10, flexShrink: 0 }}>
-          <img src="/avalanche-avax-logo.png" alt="AVAX" style={{ width: 16, height: 16, objectFit: "contain" }} />
+          <img src={assetPath("/avalanche-avax-logo.png")} alt="AVAX" style={{ width: 16, height: 16, objectFit: "contain" }} />
           <span style={{ fontFamily: "'Patrick Hand', cursive", fontSize: "0.9rem", color: "var(--ink-soft)" }}>Brick Protocol — Tokenizacion inmobiliaria en Avalanche</span>
           <button onClick={onClose} className="btn-candy" style={{ marginLeft: "auto", background: "var(--mint)", color: "var(--ink)", fontSize: "1.1rem", padding: "6px 20px", fontFamily: "'Caveat', cursive", fontWeight: 700 }}>
             Cerrar

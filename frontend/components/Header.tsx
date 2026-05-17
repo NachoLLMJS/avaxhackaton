@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { AboutModal } from "./AboutModal";
 import { HowToModal } from "./HowToModal";
+import { assetPath } from "@/lib/assets";
 
 export function Header() {
   const { address, isConnected } = useAccount();
@@ -49,7 +50,7 @@ export function Header() {
               fontFamily: "'Patrick Hand', cursive",
               color: "var(--ink)",
             }}>
-              <img src="/avalanche-avax-logo.png" alt="Avalanche" className="w-3.5 h-3.5 object-contain" />
+              <img src={assetPath("/avalanche-avax-logo.png")} alt="Avalanche" className="w-3.5 h-3.5 object-contain" />
               <span>Avalanche</span>
             </div>
           </Link>
@@ -70,16 +71,6 @@ export function Header() {
                 {label}
               </Link>
             ))}
-            <a href="https://x.com/BrickAvax" target="_blank" rel="noopener noreferrer" className="px-3 py-1.5 rounded-full text-sm transition-all flex items-center gap-1.5" style={{
-              fontFamily: "'Patrick Hand', cursive",
-              color: "var(--ink-soft)",
-            }}
-            onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "var(--cream)"; (e.currentTarget as HTMLElement).style.color = "var(--ink)"; }}
-            onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "transparent"; (e.currentTarget as HTMLElement).style.color = "var(--ink-soft)"; }}
-            >
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-              @BrickAvax
-            </a>
             {[
               { label: "Como funciona", fn: () => setShowHowTo(true) },
               { label: "Sobre Brick Protocol", fn: () => setShowAbout(true) },
@@ -94,6 +85,16 @@ export function Header() {
                 {label}
               </button>
             ))}
+            <a href="https://x.com/BrickAvax" target="_blank" rel="noopener noreferrer" className="px-3 py-1.5 rounded-full text-sm transition-all flex items-center gap-1.5" style={{
+              fontFamily: "'Patrick Hand', cursive",
+              color: "var(--ink-soft)",
+            }}
+            onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "var(--cream)"; (e.currentTarget as HTMLElement).style.color = "var(--ink)"; }}
+            onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "transparent"; (e.currentTarget as HTMLElement).style.color = "var(--ink-soft)"; }}
+            >
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              @BrickAvax
+            </a>
           </nav>
 
           {/* Wallet */}

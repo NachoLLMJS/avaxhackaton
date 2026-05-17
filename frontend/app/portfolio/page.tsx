@@ -11,6 +11,7 @@ import {
   MOCK_PROPERTIES,
 } from "@/lib/contracts";
 import Link from "next/link";
+import { assetPath } from "@/lib/assets";
 
 export default function PortfolioPage() {
   const { address, isConnected } = useAccount();
@@ -112,7 +113,7 @@ export default function PortfolioPage() {
             )}
 
             <div style={{ marginLeft: "auto", display: "flex", alignItems: "center", gap: 8 }}>
-              <img src="/avalanche-avax-logo.png" alt="AVAX" style={{ width: 18, height: 18, objectFit: "contain" }} />
+              <img src={assetPath("/avalanche-avax-logo.png")} alt="AVAX" style={{ width: 18, height: 18, objectFit: "contain" }} />
               <span style={{ fontFamily: "'Patrick Hand', cursive", fontSize: "0.85rem", color: "var(--ink-soft)" }}>Fuji Testnet</span>
             </div>
           </div>
@@ -300,7 +301,7 @@ export default function PortfolioPage() {
             alignItems: "center",
             gap: 10,
           }}>
-            <img src="/avalanche-avax-logo.png" alt="AVAX" style={{ width: 16, height: 16, objectFit: "contain" }} />
+            <img src={assetPath("/avalanche-avax-logo.png")} alt="AVAX" style={{ width: 16, height: 16, objectFit: "contain" }} />
             <span style={{ fontFamily: "'Patrick Hand', cursive", fontSize: "0.85rem", color: "var(--ink-soft)" }}>
               Brick Protocol — Tokenizacion inmobiliaria en Avalanche
             </span>

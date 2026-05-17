@@ -11,6 +11,7 @@ import {
   MOCK_PROPERTIES,
 } from "@/lib/contracts";
 import Link from "next/link";
+import { assetPath } from "@/lib/assets";
 
 function formatUSDT(amount: bigint): string {
   return (Number(amount) / 1_000_000).toLocaleString("en-US", {
@@ -123,7 +124,7 @@ export default function PropertyPage() {
               {property.name}
             </h1>
             <div style={{ marginLeft: "auto", display: "flex", alignItems: "center", gap: 6 }}>
-              <img src="/avalanche-avax-logo.png" alt="AVAX" style={{ width: 16, height: 16, objectFit: "contain" }} />
+              <img src={assetPath("/avalanche-avax-logo.png")} alt="AVAX" style={{ width: 16, height: 16, objectFit: "contain" }} />
               <span style={{ fontFamily: "'Patrick Hand', cursive", fontSize: "0.82rem", color: "var(--ink-soft)" }}>Fuji Testnet</span>
             </div>
           </div>
@@ -261,7 +262,7 @@ export default function PropertyPage() {
 
           {/* Footer */}
           <div style={{ background: "var(--lavender)", borderTop: "2px solid var(--ink)", padding: "10px 22px", display: "flex", alignItems: "center", gap: 10 }}>
-            <img src="/avalanche-avax-logo.png" alt="AVAX" style={{ width: 16, height: 16, objectFit: "contain" }} />
+            <img src={assetPath("/avalanche-avax-logo.png")} alt="AVAX" style={{ width: 16, height: 16, objectFit: "contain" }} />
             <span style={{ fontFamily: "'Patrick Hand', cursive", fontSize: "0.85rem", color: "var(--ink-soft)" }}>Brick Protocol — Tokenizacion inmobiliaria en Avalanche</span>
           </div>
         </div>

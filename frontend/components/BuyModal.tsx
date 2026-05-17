@@ -14,6 +14,7 @@ import {
   USDT_ABI,
 } from "@/lib/contracts";
 import Link from "next/link";
+import { assetPath } from "@/lib/assets";
 
 interface BuyModalProps {
   propertyId: bigint;
@@ -145,7 +146,7 @@ export function BuyModal({
 
           {/* Footer */}
           <div style={{ background: "var(--lavender)", borderTop: "2px solid var(--ink)", padding: "10px 22px", display: "flex", alignItems: "center", gap: 8 }}>
-            <img src="/avalanche-avax-logo.png" alt="AVAX" style={{ width: 16, height: 16, objectFit: "contain" }} />
+            <img src={assetPath("/avalanche-avax-logo.png")} alt="AVAX" style={{ width: 16, height: 16, objectFit: "contain" }} />
             <span style={{ fontFamily: "'Patrick Hand', cursive", fontSize: "0.85rem", color: "var(--ink-soft)" }}>Avalanche Fuji Testnet</span>
           </div>
         </div>
@@ -346,7 +347,7 @@ export function BuyModal({
 
         {/* Footer */}
         <div style={{ background: "var(--lavender)", borderTop: "2px solid var(--ink)", padding: "10px 22px", display: "flex", alignItems: "center", gap: 8 }}>
-          <img src="/avalanche-avax-logo.png" alt="AVAX" style={{ width: 16, height: 16, objectFit: "contain" }} />
+          <img src={assetPath("/avalanche-avax-logo.png")} alt="AVAX" style={{ width: 16, height: 16, objectFit: "contain" }} />
           <span style={{ fontFamily: "'Patrick Hand', cursive", fontSize: "0.85rem", color: "var(--ink-soft)" }}>Brick Protocol — Avalanche Fuji Testnet</span>
         </div>
       </div>
