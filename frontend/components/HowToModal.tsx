@@ -1,5 +1,6 @@
-import { assetPath } from "@/lib/assets";
 "use client";
+
+import { assetPath } from "@/lib/assets";
 
 interface Props {
   onClose: () => void;
