@@ -1,6 +1,6 @@
 # Brick Protocol
 
-![Brick Protocol logo](./frontend/public/brand/brick-protocol-logo-house-vault.png?raw=true)
+![Brick Protocol logo](./brick-protocol-logo-house-vault.png)
 
 Brick Protocol is a hackathon dApp built on Avalanche Fuji Testnet for fractional real-estate investing. It lets users connect a wallet, request mock USDT, buy fractions of tokenized properties, track ownership on-chain, and claim rewards once a property is fully funded.
 
@@ -190,14 +190,14 @@ The repository includes the generated visual assets in `frontend/public/brand/` 
 
 | Asset | Preview |
 | --- | --- |
-| House vault logo | ![House vault logo](./frontend/public/brand/brick-protocol-logo-house-vault.png?raw=true) |
-| Pastel house logo | ![Pastel house logo](./frontend/public/brand/brick-protocol-logo-pastel-house.png?raw=true) |
-| Property token seal | ![Property token seal](./frontend/public/brand/brick-protocol-logo-property-token-seal.png?raw=true) |
-| Token building | ![Token building logo](./frontend/public/brand/brick-protocol-logo-token-building.png?raw=true) |
-| Brick mascot | ![Brick mascot](./frontend/public/brand/brick-protocol-logo-brick-mascot.png?raw=true) |
-| Bricks progress | ![Bricks progress](./frontend/public/brand/brick-protocol-logo-bricks-progress.png?raw=true) |
-| Key deed | ![Key deed](./frontend/public/brand/brick-protocol-logo-key-deed.png?raw=true) |
-| AI generated option | ![AI logo](./frontend/public/brand/brick-protocol-logo-ai.png?raw=true) |
+| House vault logo | ![House vault logo](./brick-protocol-logo-house-vault.png) |
+| Pastel house logo | ![Pastel house logo](./brick-protocol-logo-pastel-house.png) |
+| Property token seal | ![Property token seal](./brick-protocol-logo-property-token-seal.png) |
+| Token building | ![Token building logo](./brick-protocol-logo-token-building.png) |
+| Brick mascot | ![Brick mascot](./brick-protocol-logo-brick-mascot.png) |
+| Bricks progress | ![Bricks progress](./brick-protocol-logo-bricks-progress.png) |
+| Key deed | ![Key deed](./brick-protocol-logo-key-deed.png) |
+| AI generated option | ![AI logo](./brick-protocol-logo-ai.png) |
 
 ## Run locally
 
